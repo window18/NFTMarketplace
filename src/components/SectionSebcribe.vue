@@ -5,7 +5,7 @@
 <template>
   <section class="py-[92px]">
     <div class="max-w-[1300px] px-[10px] mx-auto flex justify-between items-center">
-      <div class="w-[630px] h-[460px] relative">
+      <div class="w-[630px] h-[460px] relative" data-aos="flip-left">
         <img class="absolute" src="../assets/hero-04.png" alt="">
         <img class="absolute right-0 bottom-0" src="../assets/hero-05.png" alt="">
       </div>
