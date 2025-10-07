@@ -5,10 +5,10 @@
         <div class="w-[270px] h-[130px] mt-[25px] gap-[25px] flex flex-col">
           <p>Discover NFTs by category, track the latest drop, and and follow the collections you love. Enjoy it!</p>
           <div class="gap-[10px] flex">
-            <img src="../assets/Frame.svg" alt="">
-            <img src="../assets/Frame-1.svg" alt="">
-            <img src="../assets/Frame-2.svg" alt="">
-            <img src="../assets/Frame-3.svg" alt="">
+            <img src="@/assets/Frame.svg" alt="">
+            <img src="@/assets/Frame-1.svg" alt="">
+            <img src="@/assets/Frame-2.svg" alt="">
+            <img src="@/assets/Frame-3.svg" alt="">
           </div>
         </div>
         <div class="w-[690px] justify-between h-[175px] flex">

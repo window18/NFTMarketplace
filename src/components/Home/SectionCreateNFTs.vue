@@ -15,8 +15,8 @@ import Button from './Button.vue'
         </div>
       </div>
       <div class="w-[740px] h-[560px] relative" data-aos="fade-down" data-aos-duration="1500">
-        <img class="absolute bottom-0 z-10 left-0" src="../assets/hero-02.png" alt="">
-        <img class="absolute z-0 right-0 top-0" src="../assets/hero-03.png" alt="">
+        <img class="absolute bottom-0 z-10 left-0" src="@/assets/hero-02.png" alt="">
+        <img class="absolute z-0 right-0 top-0" src="@/assets/hero-03.png" alt="">
       </div>
     </div>
   </section>

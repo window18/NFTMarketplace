@@ -1,11 +1,9 @@
 import './assets/main.css'
 import 'aos/dist/aos.css'
 import AOS from 'aos'
-
-AOS.init()
-
+import router from './router'
 import { createApp } from 'vue'
 import App from './App.vue'
+AOS.init()
 
-
-createApp(App).mount('#app')
+createApp(App).use(router).mount('#app')

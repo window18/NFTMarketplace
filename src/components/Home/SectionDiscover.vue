@@ -44,8 +44,8 @@ import Button from './Button.vue'
       </div>
       <!-- IMG -->
       <div class="w-[575px] justify-center relative flex">
-        <img src="../assets/01.png" alt="" class="w-[465px] h-[544px] z-0" data-aos="fade-left">
-        <img src="../assets/icons-01.svg" alt="" class="absolute left-0 top-[223px]" data-aos="fade-right">
+        <img src="@/assets/01.png" alt="" class="w-[465px] h-[544px] z-0" data-aos="fade-left">
+        <img src="@/assets/icons-01.svg" alt="" class="absolute left-0 top-[223px]" data-aos="fade-right">
         <div class="absolute p-[20px] bg-[#131E3A] bottom-0 right-0 rounded-2xl border-t border-[#D6EF0E]" data-aos="fade-down-left">
           <div class="flex gap-[105px] mb-[25px]" >
             <div class="flex flex-col gap-[8px]"><p class="text-[#D6EF0E]">Ends in</p><p>05:45:47</p></div>
